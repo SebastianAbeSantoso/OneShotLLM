@@ -63,7 +63,8 @@ python/
   pilot_eval_result.py      Prints the pilot verdicts for manual review
   full_eval.py              Runs the judge on all 1,200 responses
 documents/
-  UAS_SebastianAbeSantoso   Full report (.docx and .pdf)
+  UAS_SebastianAbeSantoso   Full report (.docx)
+  Poster.pdf, poster.png    A3 poster
 VisualisasiOne-ShotLLMTaskReliability.twbx   Tableau workbook behind the dashboard
 ```
 

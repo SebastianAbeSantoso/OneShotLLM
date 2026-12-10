@@ -4,8 +4,6 @@ import pandas as pd
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 pilot_df = pd.read_csv(DATA_DIR / "pilot_evaluation.csv")
 
-pilot_df = pd.read_csv("pilot_evaluation.csv")
-
 accepted = pilot_df[pilot_df["evaluation_reason"].notna()]
 
 print(
