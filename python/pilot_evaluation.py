@@ -11,7 +11,7 @@ API_URL = "https://openrouter.ai/api/v1/chat/completions"
 JUDGE_MODEL = "xiaomi/mimo-v2.6-pro"
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DOCUMENTS_DIR = ROOT_DIR / "documents"
+DOCUMENTS_DIR = ROOT_DIR / "data"
 
 RESULTS_FILE = DOCUMENTS_DIR / "results.xlsx"
 GROUND_TRUTHS_FILE = DOCUMENTS_DIR / "ground_truths.xlsx"
