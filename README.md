@@ -10,7 +10,7 @@ How much does it cost to get a usable answer from an LLM? This project sends the
 
 ## Key findings
 
-1. **Cost per request is the wrong number to compare.** Measured per usable answer, the ranking flips. Qwen3.8 27B costs Rp 128.07 per usable answer, 27.5× more than Xiaomi MiMo-V2.6-Flash (Rp 4.66). The models that are cheapest per request rejected 40–41% of their answers.
+1. **Cost per request is the wrong number to compare.** Measured per usable answer, the ranking flips. Qwen3.8 27B costs Rp 128.07 per usable answer, 27.5x more than Xiaomi MiMo-V2.6-Flash (Rp 4.66). The models that are cheapest per request rejected 40-41% of their answers.
 2. **The highest score is not the most reliable model.** GPT-6 Luna scored 90.11 on the answers it returned, but 54 of its 100 requests came back empty while the API reported success.
 3. **A 2,048-token limit hurts reasoning models.** 72 responses hit the limit: 36 were cut off and 36 were empty because the model spent its budget on reasoning (DeepSeek V4 Flash 21, Qwen3.8 27B 15).
 4. **No model wins every task type.** Five different models had the top score across the six task categories.
@@ -26,8 +26,8 @@ How much does it cost to get a usable answer from an LLM? This project sends the
 |---|---|
 | Prompts | 50, across 6 task categories |
 | Models | 12 (6 open-weight, 6 closed) |
-| Runs | 2 per prompt–model pair |
-| Records | 50 × 12 × 2 = 1,200 |
+| Runs | 2 per prompt-model pair |
+| Records | 50 x 12 x 2 = 1,200 |
 | Collected | 25 September 2026, via OpenRouter |
 | Prices | OpenRouter rates as of 24 September 2026, converted at Rp 17,874 / USD |
 
@@ -43,7 +43,7 @@ Every model received the same standardized prompt with no conversation history o
 
 **Evaluation:**
 - Each prompt has a reference answer, acceptance criteria and a list of critical errors, written with Claude Sonnet 5.5.
-- Xiaomi MiMo-V2.6-Pro, used as an LLM judge, gave every response a 0–100 quality score and a usable / not usable label. Empty responses score 0.
+- Xiaomi MiMo-V2.6-Pro, used as an LLM judge, gave every response a 0-100 quality score and a usable / not usable label. Empty responses score 0.
 - 34 records were checked by hand. On a stratified sample, the manual verdict matched the judge in 12 of 14 cases.
 - Because the judge comes from the same model family as the winner, a subset of responses was re-judged with Claude Opus 5.5. The two judges mostly agreed, with a few disagreements on borderline cases and no sign of bias.
 
@@ -63,9 +63,10 @@ python/
   pilot_eval_result.py      Prints the pilot verdicts for manual review
   full_eval.py              Runs the judge on all 1,200 responses
 documents/
-  UAS_SebastianAbeSantoso   Full report (.docx)
-  Poster.pdf, poster.png    A3 poster
-VisualisasiOne-ShotLLMTaskReliability.twbx   Tableau workbook behind the dashboard
+  UAS_2410817210002_SebastianAbeSantoso.docx   Full report (.docx)
+  Poster.pdf, poster.png                       A3 poster
+  ppt.pptx                                     Full 10-page presentation slide
+VisualisasiOne-ShotLLMTaskReliability.twbx  Tableau workbook behind the dashboard
 ```
 
 The script that collected the 1,200 responses from the 12 models is not included, `results.xlsx` is its output.
