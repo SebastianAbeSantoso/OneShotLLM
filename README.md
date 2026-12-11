@@ -64,8 +64,10 @@ python/
   full_eval.py              Runs the judge on all 1,200 responses
 documents/
   UAS_2410817210002_SebastianAbeSantoso.docx   Full report (.docx)
+  UAS_2410817210002_SebastianAbeSantoso.pdf    Full report (.pdf)
   Poster.pdf, poster.png                       A3 poster
   ppt.pptx                                     Full 10-page presentation slide
+  lembar_konsultasi.png                        Consultation sheet
 VisualisasiOne-ShotLLMTaskReliability.twbx  Tableau workbook behind the dashboard
 ```
 
